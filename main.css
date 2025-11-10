@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.wrapper {
+  margin: 20px 5px;
+  height: 10px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+.time {
+  background-color: green;
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+}
+
+.procent {
+  margin-bottom: 20px;
+  text-align: center;
+}
